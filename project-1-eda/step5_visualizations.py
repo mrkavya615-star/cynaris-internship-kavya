@@ -15,7 +15,6 @@ plt.ylabel("Sub-Category", fontsize=11)
 plt.tight_layout()
 plt.savefig("project-1-eda/chart1_profit_by_subcategory.png", dpi=300)
 plt.close()
-
 region_df = df.groupby("Region")[["Sales", "Profit"]].sum().sort_values(by="Sales", ascending=False)
 region_df.plot(kind="bar", figsize=(8, 5), color=["#4a90e2", "#50b83c"])
 plt.title("Total Sales vs. Total Profit by Region", fontsize=13, fontweight="bold")
