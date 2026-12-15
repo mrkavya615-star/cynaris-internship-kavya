@@ -1,0 +1,11 @@
+order_id,region,category,product,sales,quantity,discount
+101,North,Electronics,Laptop,65000.0,1,0.05
+102,South,Furniture,Office Chair,12000.0,2,0.1
+103,East,Electronics,Headphones,4500.0,3,0.0
+104,West,Clothing,Jacket,3500.0,2,0.15
+105,North,Furniture,Study Desk,18000.0,1,0.1
+106,South,Electronics,Smartphone,32000.0,1,0.05
+107,East,Clothing,Running Shoes,4000.0,2,0.0
+108,West,Electronics,Monitor,15000.0,2,0.1
+109,North,Clothing,T-Shirt,12000.0,4,0.0
+110,South,Furniture,Bookshelf,9500.0,1,0.2
