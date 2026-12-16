@@ -1,0 +1,13 @@
+month,region,category,units_sold,ad_spend,revenue,profit
+Jan,North,Electronics,120,15000,180000,42000
+Jan,South,Furniture,85,10000,110000,21000
+Feb,North,Electronics,135,16500,205000,49000
+Feb,East,Clothing,210,12000,95000,28000
+Mar,West,Electronics,150,18000,230000,56000
+Mar,South,Furniture,95,11500,125000,24000
+Apr,North,Clothing,240,14000,112000,33000
+Apr,West,Electronics,165,19500,255000,64000
+May,East,Furniture,110,13000,145000,29000
+May,South,Electronics,175,21000,270000,69000
+Jun,North,Electronics,190,22500,295000,76000
+Jun,West,Clothing,260,15000,124000,36000
