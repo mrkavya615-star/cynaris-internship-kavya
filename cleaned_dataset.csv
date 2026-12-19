@@ -1,0 +1,10 @@
+order_id,order_date,customer_region,category,units_sold,unit_price,daily_sensor_temp
+101,2026-01-05,North,Electronics,10.0,500.0,22.5
+102,2026-01-06,South,Clothing,25.0,40.0,22.5
+103,2026-01-07,East,Electronics,20.0,520.0,23.1
+104,2026-01-08,West,Home Decor,18.0,300.0,24.0
+105,2026-01-09,North,Clothing,30.0,45.0,24.0
+106,2026-01-10,East,Electronics,12.0,480.0,23.8
+107,2026-01-11,South,Clothing,22.0,42.0,24.2
+108,2026-01-12,East,Home Decor,15.0,120.0,23.5
+109,2026-01-13,West,Clothing,28.0,1182.5,23.9
