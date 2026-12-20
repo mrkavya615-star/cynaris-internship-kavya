@@ -1,0 +1,5 @@
+check,metric_value,status
+Null Values Check,2,FAIL
+Duplicate Rows Check,4,FAIL
+Revenue Outliers (>3 STD),5,WARN
+Numeric Schema Types,1,PASS
