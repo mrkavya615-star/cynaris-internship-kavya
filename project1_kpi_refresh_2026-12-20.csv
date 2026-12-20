@@ -1,0 +1,19 @@
+region_name,product_name,total_qty,total_revenue
+West,Standing Desk,202,5729000.0
+West,Smart Phone,269,5010000.0
+North,Cloud Router,129,4887000.0
+South,Enterprise Laptop,193,4474500.0
+East,Enterprise Laptop,165,4431000.0
+North,Ergo Chair,97,4365000.0
+North,Enterprise Laptop,103,4244000.0
+South,Smart Phone,126,3961000.0
+West,Cloud Router,141,3839500.0
+East,Cloud Router,147,3517000.0
+East,Ergo Chair,147,3460500.0
+East,Standing Desk,154,3147000.0
+East,Smart Phone,150,2765500.0
+South,Cloud Router,63,2682000.0
+South,Standing Desk,65,1754500.0
+North,Standing Desk,82,1540500.0
+South,Ergo Chair,36,1461000.0
+North,Smart Phone,99,1439500.0

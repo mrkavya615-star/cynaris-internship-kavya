@@ -1,0 +1,14 @@
+region_name,category,rev,cat_rank_in_region
+East,Technology,10713500.0,1.0
+East,Furniture,6607500.0,2.0
+North,Technology,10570500.0,1.0
+North,Furniture,5905500.0,2.0
+South,Technology,11117500.0,1.0
+South,Furniture,3215500.0,2.0
+West,Technology,9848500.0,1.0
+West,Furniture,6156500.0,2.0
+East,ALL CATEGORIES (SUBTOTAL),17321000.0,
+North,ALL CATEGORIES (SUBTOTAL),16476000.0,
+South,ALL CATEGORIES (SUBTOTAL),14333000.0,
+West,ALL CATEGORIES (SUBTOTAL),16005000.0,
+ALL REGIONS,GRAND TOTAL,64135000.0,
