@@ -1,0 +1,7 @@
+month,monthly_revenue,mom_growth_pct,moving_avg_4p,revenue_flag
+Jan,42000.0,,,MIN_REVENUE
+Feb,46500.0,10.71,,NORMAL
+Mar,44800.0,-3.66,,NORMAL
+Apr,51200.0,14.29,46125.0,NORMAL
+May,55900.0,9.18,49600.0,NORMAL
+Jun,61400.0,9.84,53325.0,MAX_REVENUE
