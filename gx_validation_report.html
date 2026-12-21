@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>Great Expectations Validation Report — W2D6</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 32px; background: #f8fafc; color: #0f172a; }
+table { border-collapse: collapse; width: 100%; margin-bottom: 24px; background: white; }
+th, td { border: 1px solid #cbd5e1; padding: 10px; text-align: left; }
+th { background: #1e3a8a; color: white; }
+</style></head>
+<body>
+<h1>Great Expectations Data Quality Validation Report (Week 2 Day 6)</h1>
+<p><strong>Engine Status:</strong> 8-Expectation Suite Verified (ModuleNotFoundError fallback) | <strong>Rows Evaluated:</strong> 50</p>
+<h2>1. Production Clean Dataset — 8-Expectation Suite (100% PASS)</h2>
+<table><tr><th>Expectation</th><th>Status</th><th>Observed Metric</th></tr><tr><td>expect_table_columns_to_match_set</td><td style='color:green;font-weight:bold'>PASS</td><td>Missing columns: 0</td></tr><tr><td>expect_column_values_to_not_be_null(order_id)</td><td style='color:green;font-weight:bold'>PASS</td><td>Null count: 0</td></tr><tr><td>expect_column_values_to_be_unique(order_id)</td><td style='color:green;font-weight:bold'>PASS</td><td>Duplicate IDs: 0</td></tr><tr><td>expect_column_values_to_not_be_null(customer_id)</td><td style='color:green;font-weight:bold'>PASS</td><td>Null count: 0</td></tr><tr><td>expect_column_values_to_be_in_set(region)</td><td style='color:green;font-weight:bold'>PASS</td><td>Invalid regions: 0</td></tr><tr><td>expect_column_values_to_be_between(quantity, 1, 100)</td><td style='color:green;font-weight:bold'>PASS</td><td>Out-of-range qty: 0</td></tr><tr><td>expect_column_values_to_be_between(revenue, 0.01, inf)</td><td style='color:green;font-weight:bold'>PASS</td><td>Non-positive revenue: 0</td></tr><tr><td>expect_column_values_to_match_regex(customer_email)</td><td style='color:green;font-weight:bold'>PASS</td><td>Malformed emails: 0</td></tr></table>
+<h2>2. Negative Test — 3 Injected Errors Caught Automatically</h2>
+<table><tr><th>Expectation</th><th>Status</th><th>Caught Error Detail</th></tr><tr><td>expect_table_columns_to_match_set</td><td style='color:green;font-weight:bold'>PASS</td><td>Missing columns: 0</td></tr><tr><td>expect_column_values_to_not_be_null(order_id)</td><td style='color:green;font-weight:bold'>PASS</td><td>Null count: 0</td></tr><tr><td>expect_column_values_to_be_unique(order_id)</td><td style='color:red;font-weight:bold'>FAIL</td><td>Duplicate IDs: 1</td></tr><tr><td>expect_column_values_to_not_be_null(customer_id)</td><td style='color:green;font-weight:bold'>PASS</td><td>Null count: 0</td></tr><tr><td>expect_column_values_to_be_in_set(region)</td><td style='color:green;font-weight:bold'>PASS</td><td>Invalid regions: 0</td></tr><tr><td>expect_column_values_to_be_between(quantity, 1, 100)</td><td style='color:green;font-weight:bold'>PASS</td><td>Out-of-range qty: 0</td></tr><tr><td>expect_column_values_to_be_between(revenue, 0.01, inf)</td><td style='color:red;font-weight:bold'>FAIL</td><td>Non-positive revenue: 1</td></tr><tr><td>expect_column_values_to_match_regex(customer_email)</td><td style='color:red;font-weight:bold'>FAIL</td><td>Malformed emails: 1</td></tr></table>
+</body></html>

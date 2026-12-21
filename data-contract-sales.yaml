@@ -1,0 +1,55 @@
+dataContractSpecification: 0.9.3
+id: sales-orders-analytics-v1
+info:
+  title: Sales Orders Producer-Consumer Data Contract
+  version: 1.0.0
+  owner: data-engineering
+  consumer: bi-dashboard-analytics
+  sla: "99.5% freshness within 2 hours of order close"
+  compliance: "India Digital Personal Data Protection (DPDP) Act 2023"
+models:
+  sales_orders:
+    description: Clean order-level revenue fact table feeding Executive BI Dashboards
+    fields:
+      order_id:
+        type: integer
+        required: true
+        unique: true
+        pii: false
+        classification: internal
+      order_date:
+        type: date
+        required: true
+        pii: false
+        classification: internal
+      customer_id:
+        type: string
+        required: true
+        pii: true
+        classification: confidential
+        masking_policy: SHA-256 deterministic tokenisation
+      customer_email:
+        type: string
+        required: true
+        format: email
+        pii: true
+        classification: restricted
+        masking_policy: Partial mask (u***@domain.com) in BI layer; encrypted at rest
+      region:
+        type: string
+        required: true
+        enum: [North, South, East, West]
+        classification: internal
+      category:
+        type: string
+        required: true
+        classification: internal
+      quantity:
+        type: integer
+        required: true
+        minimum: 1
+        maximum: 100
+      revenue:
+        type: number
+        required: true
+        minimum: 0.01
