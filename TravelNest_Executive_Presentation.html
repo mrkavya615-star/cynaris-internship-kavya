@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TravelNest OTA — Executive Client Presentation (Week 4 Final Delivery)</title>
+<style>
+  body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; background: #0f172a; color: #f8fafc; }
+  .slide { max-width: 1000px; margin: 32px auto; background: #1e293b; border-radius: 12px; padding: 36px 44px; box-shadow: 0 10px 30px rgba(0,0,0,0.35); }
+  h1, h2 { color: #38bdf8; margin-top: 0; }
+  .kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 24px 0; }
+  .kpi { background: #0f172a; border-left: 4px solid #38bdf8; padding: 16px; border-radius: 8px; }
+  .kpi-val { font-size: 24px; font-weight: bold; color: #f8fafc; }
+  .kpi-lbl { font-size: 13px; color: #94a3b8; margin-top: 4px; }
+  table { width: 100%; border-collapse: collapse; margin-top: 16px; background: #0f172a; }
+  th, td { border: 1px solid #334155; padding: 10px 12px; text-align: left; }
+  th { background: #0284c7; color: white; }
+  img { width: 100%; border-radius: 8px; margin-top: 16px; background: white; }
+  li { margin-bottom: 10px; line-height: 1.5; }
+</style>
+</head>
+<body>
+
+<div class="slide">
+  <h1>TravelNest OTA — Cohort Retention, LTV & Channel Strategy</h1>
+  <p><strong>Prepared for:</strong> Head of Business & Growth, TravelNest OTA (Goa) | <strong>Prepared by:</strong> Kavya, Data Analyst Intern</p>
+  <div class="kpi-grid">
+    <div class="kpi"><div class="kpi-val">60.0%</div><div class="kpi-lbl">3-Month Retention Rate</div></div>
+    <div class="kpi"><div class="kpi-val">36.5%</div><div class="kpi-lbl">6-Month Retention Rate</div></div>
+    <div class="kpi"><div class="kpi-val">7.6%</div><div class="kpi-lbl">12-Month Retention Rate</div></div>
+    <div class="kpi"><div class="kpi-val">2025-02</div><div class="kpi-lbl">Highest-LTV Cohort</div></div>
+  </div>
+  <p><strong>Executive Takeaway:</strong> Customers acquired in <strong>2025-02</strong> achieved the highest cumulative LTV at <strong>₹201,445 ± ₹13,576 (95% CI)</strong>, validated via two-sample Welch's t-test (<em>p</em> &lt; 0.001) against all other monthly cohorts.</p>
+</div>
+
+<div class="slide">
+  <h2>Slide 2 — 12-Month Cohort Retention Heatmap</h2>
+  <p>Monthly first-booking cohorts tracked across months 0–12 (accurate to ±1%):</p>
+  <img src="travelnest_w3_cohort_heatmap.png" alt="12-Month Cohort Retention Heatmap">
+</div>
+
+<div class="slide">
+  <h2>Slide 3 — Statistical LTV & Acquisition Channel Efficiency</h2>
+  <table>
+    <tr><th>Acquisition Channel</th><th>Customers</th><th>Mean LTV</th><th>CAC</th><th>LTV : CAC</th><th>Repeat Rate</th></tr>
+    <tr><td>Organic Search (SEO)</td><td>221</td><td>₹146,488</td><td>₹950</td><td><strong>154.2x</strong></td><td>99.5%</td></tr><tr><td>Corporate Direct</td><td>243</td><td>₹164,869</td><td>₹1,800</td><td><strong>91.6x</strong></td><td>100.0%</td></tr><tr><td>OTA Meta-Search</td><td>186</td><td>₹136,364</td><td>₹2,400</td><td><strong>56.8x</strong></td><td>98.4%</td></tr><tr><td>Paid Social Ads</td><td>113</td><td>₹130,976</td><td>₹3,100</td><td><strong>42.2x</strong></td><td>97.3%</td></tr>
+  </table>
+  <img src="travelnest_w3_ltv_and_channels_dashboard.png" alt="Revenue per Cohort and Channel LTV:CAC">
+</div>
+
+<div class="slide">
+  <h2>Slide 4 — Actionable Recommendations for TravelNest OTA</h2>
+  <ol>
+    <li><strong>Scale Organic Search (SEO) Content & Destination Landing Pages:</strong> Delivers the highest LTV:CAC efficiency at lowest acquisition cost (₹950).</li>
+    <li><strong>Expand Corporate Direct B2B Account Contracts:</strong> Drives the highest repeat booking frequency and multi-night room revenue.</li>
+    <li><strong>Reallocate Paid Social Spend Toward High-Intent Retargeting & Q4 Festive Pre-Booking Campaigns:</strong> Shift budget from high-CAC Paid Social (₹3,100) into Q4 festive loyalty bundles where cohort LTV peaks significantly.</li>
+  </ol>
+</div>
+
+</body>
+</html>
