@@ -1,0 +1,5 @@
+region,region_manager_role,rls_filter_dax
+North,North_Manager,"[Region] = ""North"""
+South,South_Manager,"[Region] = ""South"""
+East,East_Manager,"[Region] = ""East"""
+West,West_Manager,"[Region] = ""West"""
