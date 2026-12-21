@@ -1,0 +1,5 @@
+Hypothesis_Test,Method,Test_Statistic,P_Value,Conclusion
+Test 1: High (>=15%) vs Low (<15%) Discount Revenue,Two-Sample Welch t-test,-0.7873,0.431823,No Significant Difference
+Test 2: Q4 Peak (Oct-Dec) vs Off-Peak Revenue,Two-Sample Welch t-test,1.5284,0.12771,No Significant Difference
+Test 3: Revenue Differences Across 4 Regions,One-Way ANOVA (F-test),0.5054,0.678691,No Significant Difference
+Test 4: Product Category vs Region Purchase Pattern,Chi-Square Independence,7.6675,0.263487,Independent Distribution
