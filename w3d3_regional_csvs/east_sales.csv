@@ -1,0 +1,121 @@
+order_id,order_date,region,category,product,quantity,unit_price,revenue,cost
+9401,2025-05-13,East,Furniture,Ergonomic Mesh Chair,7,15529.02,108703.14,76869.51
+9402,2025-05-19,East,Furniture,Standing Desk Pro,4,5615.32,22461.28,14354.12
+9403,2026-01-08,East,Furniture,Ergonomic Mesh Chair,1,17067.55,19798.36,12618.95
+9404,2025-09-16,East,Office Supplies,A4 Paper Box,3,11175.36,33526.08,19693.85
+9405,2026-04-23,East,Technology,Enterprise Laptop Pro,7,5971.07,48485.09,35672.4
+9406,2025-09-25,East,Furniture,Ergonomic Mesh Chair,11,10760.69,118367.59,88935.41
+9407,2025-10-02,East,Technology,Enterprise Laptop Pro,2,19849.84,39699.68,23634.54
+9408,2026-04-19,East,Technology,Cloud Router X1,2,11377.9,26396.73,19937.1
+9409,2026-08-22,East,Office Supplies,Laser Toner Pack,9,17487.72,182571.8,107075.57
+9410,2025-09-17,East,Office Supplies,A4 Paper Box,8,19663.42,157307.36,106713.28
+9411,2025-12-17,East,Furniture,Standing Desk Pro,6,11408.67,68452.02,50164.45
+9412,2025-12-17,East,Furniture,Ergonomic Mesh Chair,3,15093.39,45280.17,32330.35
+9413,2025-07-28,East,Technology,Cloud Router X1,2,8628.39,17256.78,11335.07
+9414,2026-06-28,East,Technology,4K Monitor Ultra,13,8840.55,133315.49,77549.85
+9415,2026-09-09,East,Office Supplies,Laser Toner Pack,1,11201.49,12993.73,9721.8
+9416,2026-12-30,East,Office Supplies,Laser Toner Pack,5,14065.95,81582.51,53404.78
+9417,2025-12-21,East,Technology,Cloud Router X1,7,6117.82,42824.74,26985.2
+9418,2026-01-25,East,Furniture,Ergonomic Mesh Chair,10,20925.19,242732.2,166824.47
+9419,2026-08-20,East,Technology,4K Monitor Ultra,7,24081.31,195540.24,138200.84
+9420,2026-02-12,East,Technology,Cloud Router X1,5,3747.96,21738.17,15830.49
+9421,2026-02-12,East,Furniture,Conference Table,9,21702.73,226576.5,140296.47
+9422,2026-11-07,East,Office Supplies,Smart Whiteboard,5,21381.09,124010.32,89895.54
+9423,2025-11-17,East,Technology,Enterprise Laptop Pro,1,23502.63,23502.63,16340.95
+9424,2025-03-17,East,Technology,4K Monitor Ultra,13,5411.89,70354.57,48517.55
+9425,2026-04-14,East,Office Supplies,A4 Paper Box,1,6807.66,7896.89,4934.03
+9426,2026-06-11,East,Technology,Enterprise Laptop Pro,3,23699.75,82475.13,60089.73
+9427,2025-09-30,East,Furniture,Conference Table,2,1608.04,3216.08,1877.53
+9428,2025-09-28,East,Furniture,Conference Table,2,18705.33,37410.66,23223.03
+9429,2025-06-12,East,Technology,Cloud Router X1,1,23855.48,23855.48,15038.29
+9430,2026-11-18,East,Furniture,Standing Desk Pro,7,9356.14,75971.86,53328.77
+9431,2025-05-03,East,Furniture,Standing Desk Pro,5,3086.1,15430.5,9579.51
+9432,2026-02-15,East,Technology,4K Monitor Ultra,4,15703.27,72863.17,43767.18
+9433,2026-10-23,East,Technology,Cloud Router X1,8,18499.18,171672.39,109091.0
+9434,2026-12-13,East,Technology,Cloud Router X1,3,15520.12,54010.02,40102.94
+9435,2025-03-03,East,Furniture,Ergonomic Mesh Chair,7,5979.21,41854.47,25328.99
+9436,2026-02-03,East,Office Supplies,Laser Toner Pack,10,8118.41,94173.56,71806.68
+9437,2026-06-23,East,Technology,Enterprise Laptop Pro,12,14257.64,198466.35,117518.59
+9438,2025-10-28,East,Furniture,Conference Table,4,13512.14,54048.56,31843.03
+9439,2025-05-15,East,Office Supplies,Laser Toner Pack,3,15278.37,45835.11,33659.43
+9440,2025-07-04,East,Technology,Enterprise Laptop Pro,4,24800.7,99202.8,70453.54
+9441,2026-01-14,East,Technology,Enterprise Laptop Pro,13,12865.15,194006.46,138587.19
+9442,2026-06-08,East,Technology,Cloud Router X1,13,11973.14,180554.95,108594.89
+9443,2026-04-28,East,Technology,Cloud Router X1,10,3613.86,41920.78,29546.94
+9444,2026-03-12,East,Technology,Cloud Router X1,6,2314.8,16111.01,11079.39
+9445,2026-05-18,East,Furniture,Conference Table,9,24378.62,254512.79,186611.57
+9446,2026-04-29,East,Office Supplies,A4 Paper Box,1,15164.46,17590.77,10546.38
+9447,2026-05-19,East,Office Supplies,Laser Toner Pack,3,22374.18,77862.15,47376.98
+9448,2026-06-09,East,Furniture,Ergonomic Mesh Chair,3,18056.23,62835.68,40289.16
+9449,2026-09-07,East,Furniture,Conference Table,5,20629.11,119648.84,87601.18
+9450,2026-03-16,East,Furniture,Conference Table,5,16815.82,97531.76,69648.8
+9451,2025-01-14,East,Technology,Cloud Router X1,13,5838.86,75905.18,52556.96
+9452,2025-03-02,East,Technology,4K Monitor Ultra,5,4108.71,20543.55,12372.91
+9453,2025-06-30,East,Furniture,Ergonomic Mesh Chair,10,17917.07,179170.7,131531.64
+9454,2026-01-20,East,Technology,Enterprise Laptop Pro,11,8497.33,108425.93,71202.21
+9455,2026-02-18,East,Furniture,Standing Desk Pro,1,14583.05,16916.34,12921.7
+9456,2026-10-31,East,Technology,Cloud Router X1,12,18783.84,261471.05,192303.24
+9457,2025-06-17,East,Furniture,Standing Desk Pro,11,22665.16,249316.76,177226.85
+9458,2026-03-08,East,Furniture,Standing Desk Pro,3,14336.36,49890.53,31820.76
+9459,2026-02-04,East,Office Supplies,A4 Paper Box,6,12548.59,87338.19,59843.53
+9460,2025-11-17,East,Technology,4K Monitor Ultra,11,10817.07,118987.77,71164.41
+9461,2025-09-23,East,Furniture,Conference Table,5,14922.25,74611.25,53761.18
+9462,2026-12-24,East,Furniture,Ergonomic Mesh Chair,11,21219.01,270754.57,206902.89
+9463,2025-07-11,East,Office Supplies,Laser Toner Pack,12,16535.59,198427.08,121608.16
+9464,2025-06-07,East,Furniture,Conference Table,12,8679.5,104154.0,62534.43
+9465,2025-10-12,East,Technology,4K Monitor Ultra,10,3524.0,35240.0,23265.72
+9466,2026-10-20,East,Furniture,Ergonomic Mesh Chair,6,9742.03,67804.53,50772.35
+9467,2025-06-08,East,Technology,Cloud Router X1,8,4811.77,38494.16,28928.2
+9468,2025-09-23,East,Technology,4K Monitor Ultra,2,4767.4,9534.8,5669.9
+9469,2026-05-24,East,Technology,Enterprise Laptop Pro,6,11056.52,76953.38,50924.35
+9470,2025-11-18,East,Technology,4K Monitor Ultra,5,22371.29,111856.45,84301.16
+9471,2025-11-29,East,Furniture,Conference Table,9,12000.56,108005.04,71186.02
+9472,2026-04-18,East,Technology,Cloud Router X1,2,7211.76,16731.28,10692.06
+9473,2025-03-09,East,Technology,Enterprise Laptop Pro,5,19746.17,98730.85,64274.71
+9474,2026-01-31,East,Furniture,Ergonomic Mesh Chair,10,22678.66,263072.46,155549.39
+9475,2026-04-06,East,Technology,Enterprise Laptop Pro,8,23104.44,214409.2,142462.33
+9476,2026-05-24,East,Furniture,Standing Desk Pro,7,17399.44,141283.45,97532.49
+9477,2026-12-23,East,Technology,Cloud Router X1,3,10724.71,37321.99,25144.4
+9478,2026-03-26,East,Technology,Enterprise Laptop Pro,2,1678.4,3893.89,2933.36
+9479,2026-11-12,East,Technology,4K Monitor Ultra,11,22839.74,291435.08,216477.45
+9480,2026-02-23,East,Technology,Cloud Router X1,3,20425.09,71079.31,53707.78
+9481,2026-02-25,East,Office Supplies,A4 Paper Box,6,7660.42,53316.52,41027.07
+9482,2025-07-26,East,Technology,4K Monitor Ultra,10,24503.96,245039.6,183178.0
+9483,2025-08-22,East,Technology,Cloud Router X1,13,15578.37,202518.81,128362.1
+9484,2025-05-31,East,Furniture,Standing Desk Pro,13,12904.63,167760.19,99137.57
+9485,2026-09-27,East,Technology,Enterprise Laptop Pro,2,21236.06,49267.66,32860.52
+9486,2026-05-09,East,Technology,Cloud Router X1,2,13174.47,30564.77,22813.16
+9487,2026-04-29,East,Furniture,Conference Table,9,23084.13,240998.32,166883.79
+9488,2026-06-04,East,Furniture,Standing Desk Pro,9,5857.69,61154.28,40478.1
+9489,2026-05-15,East,Furniture,Conference Table,13,6764.61,102010.32,69900.53
+9490,2025-03-11,East,Technology,4K Monitor Ultra,7,13621.95,95353.65,72819.95
+9491,2026-04-13,East,Furniture,Ergonomic Mesh Chair,2,3646.02,8458.77,6095.21
+9492,2026-06-15,East,Technology,Enterprise Laptop Pro,4,2810.22,13039.42,8958.8
+9493,2026-03-27,East,Furniture,Conference Table,13,23901.4,360433.11,268555.53
+9494,2025-10-14,East,Furniture,Conference Table,4,2239.63,8958.52,6443.53
+9495,2026-09-09,East,Office Supplies,Smart Whiteboard,2,22242.45,51602.48,38004.9
+9496,2025-07-08,East,Office Supplies,Smart Whiteboard,2,3778.3,7556.6,4867.44
+9497,2025-08-02,East,Furniture,Ergonomic Mesh Chair,11,20078.74,220866.14,150213.48
+9498,2025-04-12,East,Office Supplies,A4 Paper Box,6,14628.6,87771.6,61157.21
+9499,2025-12-18,East,Technology,4K Monitor Ultra,5,20132.42,100662.1,73435.32
+9500,2026-01-09,East,Technology,4K Monitor Ultra,5,24246.05,140627.09,96275.24
+9501,2025-10-21,East,Office Supplies,Smart Whiteboard,1,17726.57,17726.57,11332.75
+9502,2026-09-13,East,Office Supplies,Laser Toner Pack,3,15811.03,55022.38,37818.26
+9503,2026-11-30,East,Furniture,Ergonomic Mesh Chair,5,10386.48,60241.58,44347.9
+9504,2026-06-01,East,Furniture,Ergonomic Mesh Chair,10,11853.45,137500.02,100419.08
+9505,2025-09-08,East,Technology,Enterprise Laptop Pro,10,18299.82,182998.2,119403.44
+9506,2026-11-03,East,Office Supplies,Laser Toner Pack,10,16391.12,190136.99,127119.88
+9507,2025-07-14,East,Office Supplies,Smart Whiteboard,1,18727.05,18727.05,13721.68
+9508,2026-02-28,East,Furniture,Conference Table,4,15478.08,71818.29,43661.41
+9509,2025-12-14,East,Office Supplies,Smart Whiteboard,12,6555.59,78667.08,55812.64
+9510,2025-05-30,East,Furniture,Ergonomic Mesh Chair,12,8139.56,97674.72,60533.68
+9511,2026-07-20,East,Furniture,Standing Desk Pro,11,18495.72,236005.39,136968.29
+9512,2025-07-03,East,Technology,Cloud Router X1,1,20930.63,20930.63,15769.28
+9513,2026-02-01,East,Furniture,Standing Desk Pro,7,9151.08,74306.77,52763.0
+9514,2025-10-08,East,Furniture,Standing Desk Pro,9,11970.75,107736.75,70124.06
+9515,2026-12-18,East,Technology,Enterprise Laptop Pro,10,23546.49,273139.28,171334.1
+9516,2025-12-20,East,Furniture,Ergonomic Mesh Chair,8,14686.4,117491.2,90080.56
+9517,2025-06-12,East,Furniture,Ergonomic Mesh Chair,3,14620.34,43861.02,29636.69
+9518,2025-03-30,East,Technology,Enterprise Laptop Pro,10,19113.22,191132.2,132925.12
+9519,2025-09-30,East,Technology,4K Monitor Ultra,10,2707.09,27070.9,19401.06
+9520,2026-09-03,East,Furniture,Ergonomic Mesh Chair,5,16455.84,95443.87,71423.96
